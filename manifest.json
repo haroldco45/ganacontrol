@@ -1,0 +1,16 @@
+{
+  "name": "GanaControl PWA",
+  "short_name": "GanaControl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#15803d",
+  "theme-color": "#15803d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2304/2304227.png",
+      "sizes": "512  512",
+      "type": "image/png"
+    }
+  ]
+}
